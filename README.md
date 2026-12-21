@@ -19,10 +19,10 @@ Results sync automatically to MySQL when online. The teacher dashboard shows a r
 
 | | URL |
 |---|---|
-| Teacher Dashboard | `https://bodhai.up.railway.app/BodhAI_Teacher.html` |
-| Student Quiz | `https://bodhai.up.railway.app/BodhAI_Student.html` |
-| Admin Panel | `https://bodhai.up.railway.app/BodhAI_Admin.html` |
-| API Health | `https://bodhai.up.railway.app/api/health` |
+| Teacher Dashboard | `https://web-production-49c08df9.up.railway.app/BodhAI_Teacher.html` |
+| Student Quiz | `https://web-production-49c08df9.up.railway.app/BodhAI_Student.html` |
+| Admin Panel | `https://web-production-49c08df9.up.railway.app/BodhAI_Admin.html` |
+| API Health | `https://web-production-49c08df9.up.railway.app/api/health` |
 
 ---
 
